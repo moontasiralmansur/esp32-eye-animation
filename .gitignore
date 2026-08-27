@@ -1,0 +1,17 @@
+# Build / generated files
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.tmp
+.pio/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
