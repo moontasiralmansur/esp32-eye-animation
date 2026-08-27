@@ -2,7 +2,7 @@
 
 An ESP32-based animated eye display using a 128x64 SSD1306 OLED, with random movement and blinking.
 
-This is a personal fun/learning electronics project inspired by the style of animated eyes seen in EMO desk robots.
+A personal fun ESP32 project inspired by the style of animated eyes seen in EMO desk robots.
 
 **Project by:** Moontasir Al Mansur
 
